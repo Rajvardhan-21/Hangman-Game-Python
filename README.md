@@ -1,44 +1,34 @@
-# -Hangman-Game-Python-
-Developed a console-based Hangman Game .The game allows players to guess a randomly selected word letter by letter with a limited number of attempts.
+# Hangman Game (Python)
 
-## 📌 Overview
-Built as an individual project during Semester 1 at Vidyalankar School of Information Technology (VSIT), this terminal game reinforces core programming concepts and structured problem-solving through interactive gameplay[cite: 6].
+**Console-based word-guessing game built as an individual Semester 1 Python project at Vidyalankar School of Information Technology (VSIT).**
 
-Colab Link 🐍 :https://colab.research.google.com/drive/1BEeH9cQp8LrCyY-saO2OM6pdVnFeaWUi?usp=sharing
+- **Google Colab Notebook:** [Open in Colab](https://colab.research.google.com/drive/1BEeH9cQp8LrCyY-saO2OM6pdVnFeaWUi?usp=sharing)
 
-## ✨ Features & Concepts Applied
+---
 
-| Category | Details |
-| :--- | :--- |
-| 🎮 Core Gameplay | Random word selection with letter-by-letter user guesses and a fixed attempt counter |
-| 🔄 Control Flow | Uses while/for loops and conditional statements to validate inputs and track win/loss states |
-| 📝 Data Handling | Leverages Python lists and strings to mask hidden letters and record guessed characters |
-| 🎲 Standard Library | Integrates Python's built-in random module for dynamic word generation[cite: 6] |
+## Overview
 
-## 🛠️ Project Specifications
+Players guess letters of a randomly selected word (`python`, `computer`, `programming`, `database`, `datascience`) within 6 allowed wrong attempts. Built to practice Python fundamentals: loops, conditionals, input validation, string masking, list tracking, and the standard-library `random` module.
 
-| Attribute | Value |
-| :--- | :--- |
-| 💻 Language | Python |
-| 📚 Project Type | Academic / Individual Project |
-| 🗓️ Timeline | Semester 1 (Aug 2025) |
-| 🏫 Institution | Vidyalankar School of Information Technology[cite: 6] |
+## Run Locally
 
-## 🚀 Run Online or Locally
+```bash
+git clone https://github.com/Rajvardhan-21/Hangman-Game-Python.git
+cd Hangman-Game-Python
+python "Hangman Game.py"
+```
 
-| Option | Action | Link / Command |
-| :--- | :--- | :--- |
-| ☁️ Google Colab | Run directly in your browser without setup | https://colab.research.google.com/drive/1BEeH9cQp8LrCyY-saO2OM6pdVnFeaWUi?usp=sharing |
-| 🖥️ Local Terminal | Download the `.py` / `.ipynb` file from Colab and run locally | `python hangman.py` |
+## Project Structure
 
-## 📁 Suggested Repository Layout
+```text
+Hangman-Game-Python/
+├── Hangman Game.py   # Standalone console implementation
+├── .gitignore
+├── LICENSE
+└── README.md
+```
 
-| File | Description |
-| :--- | :--- |
-| 📓 `Hangman_Game.ipynb` | Google Colab notebook containing the full Python implementation |
-| 🐍 `hangman.py` | Standalone Python script for terminal execution |
-| 📝 `README.md` | Project documentation |
+## Author & License
 
-## 👨‍💻 Author
-
-Rajvardhan Yadav
+**Rajvardhan Yadav** · B.Sc. Data Science Student, VSIT Mumbai · Semester 1 (Aug 2025) · [GitHub](https://github.com/Rajvardhan-21)  
+Licensed under the [MIT License](./LICENSE).
